@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Notebook outputs: trained weights (over GitHub's 100 MB limit) and copied dataset
+notebook/out/results/model.pth
+notebook/out/clean/
